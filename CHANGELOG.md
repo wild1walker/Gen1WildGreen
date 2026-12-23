@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.79.0
+
+Re-pinned to **Crystal Animated Sprites 0.6.2**, **Gen1WildQOL 1.35.1** and
+**Gen1WildUI 1.44.1**.
+
+- **Using a LINK CABLE no longer locks the game on a white screen.** Kadabra,
+  Machoke, Graveler and Haunter evolved and the cable broke as it should, and
+  then the screen stayed white with nothing to press. You go back to your bag
+  now, as you always should have.
+- **Crystal Animated Sprites 0.6.2** clears out the sprite sets its older
+  versions left behind, once the current set is built. Each one was 20 to
+  33 MB. The sprites look and play the same.
+- **No more dark bars down the sides of a 3D battle.** This is for anyone
+  playing with a voxel mod alongside the suite and **BATTLE BG** on `WORLD`:
+  the dimming meant for the map around a flat battle was landing on the 3D
+  scene. It is lifted there now, and your setting is not changed.
+- **The cart asks for game version 0.2.62 or newer.** It said 0.2.57, but
+  anything before 0.2.62 skips both halves of the suite without a word and
+  plays plain Red. An older game now says it needs updating instead.
+
 ## 1.78.0
 
 Re-pinned to **Gen1WildQOL 1.35.0** and **Crystal Animated Sprites 0.6.1**.
