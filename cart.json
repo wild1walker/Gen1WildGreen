@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "wild_green",
   "title": "Wild Green",
-  "version": "1.79.0",
+  "version": "1.79.1",
   "author": "wild1walker",
   "repo": "wild1walker/Gen1WildGreen",
   "summary": "Red, played as its own version: the Gen1Wild suite pinned whole, and a green player.",
@@ -17,8 +17,8 @@
       "id": "gen1_wild_qol",
       "source": "github",
       "repo": "wild1walker/Gen1WildQOL",
-      "version": "1.35.1",
-      "sha256": "25d71fa6703bccac6f82d793ad441f1b3d687e793ddca11ba063368a37ac7718"
+      "version": "1.35.2",
+      "sha256": "d82e8d596f96259a5ed7aac522c871b9581e41804fb4cfbfc9e2353207473769"
     },
     {
       "id": "crystal_animated_sprites",
@@ -34,8 +34,8 @@
       "id": "gen1_wild_ui",
       "source": "github",
       "repo": "wild1walker/Gen1WildUI",
-      "version": "1.44.1",
-      "sha256": "134a61029cc99f90373438b8fe590ad51c90bb1e3962a28c9dfa1199bead9da4"
+      "version": "1.44.2",
+      "sha256": "f6932c9f13ae26d67c2b264e36aefe4885b0d8aad53a4db23e7c1ede95bb3bbe"
     },
     {
       "id": "wild_green",

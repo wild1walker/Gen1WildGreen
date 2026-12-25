@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.79.1
+
+Re-pinned to **Gen1WildQOL 1.35.2** and **Gen1WildUI 1.44.2**.
+
+- **A POKéMON from Gold, Silver or Crystal comes out of the GLOBAL BOX again.**
+  Since game version 0.4.0 every one was refused. None were lost; they stayed
+  in the box and can be taken out now. A species or a move Red does not know
+  is still refused, as before.
+- The rest of both updates is for Gold, Silver and Crystal, and changes
+  nothing here.
+
 ## 1.79.0
 
 Re-pinned to **Crystal Animated Sprites 0.6.2**, **Gen1WildQOL 1.35.1** and
